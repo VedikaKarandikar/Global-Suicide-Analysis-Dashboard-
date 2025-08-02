@@ -1,0 +1,2 @@
+# Global Suicide Analysis Dashboard 
+This dashboard provides a visual analysis of global suicide trends based on data from 1985 to 2016. It highlights patterns across age groups, genders, and time to help identify vulnerable populations and potential risk factors. The data is sourced from the World Health Organization (WHO) and includes metrics such as suicide counts and suicide rates per million population. This dashboard aims to support awareness, research, and policy planning around global mental health challenges.
