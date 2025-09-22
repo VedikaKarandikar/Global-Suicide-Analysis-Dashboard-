@@ -1,2 +1,2 @@
-# Global Suicide Analysis Dashboard 
-This dashboard provides a visual analysis of global suicide trends based on data from 1985 to 2016. It highlights patterns across age groups, genders, and time to help identify vulnerable populations and potential risk factors. The data is sourced from the World Health Organization (WHO) and includes metrics such as suicide counts and suicide rates per million population. This dashboard aims to support awareness, research, and policy planning around global mental health challenges.
+# Suicide Rate Analysis Dashboard 
+This interactive Tableau dashboard, "Suicide Rate Analysis," provides a comprehensive look at global suicide data. It features a world map, trend analysis, and a gender comparison chart, allowing users to explore and understand suicide rate patterns. The project demonstrates skills in data preparation, visualization, and creating an interactive user experience.
